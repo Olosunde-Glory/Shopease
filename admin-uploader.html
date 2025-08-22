@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Jersey Uploader</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f4f8;
+      padding: 2em;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 2em;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 1em;
+      color: #2a9d8f;
+    }
+    label {
+      display: block;
+      margin-top: 1em;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 0.7em;
+      margin-top: 0.3em;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      margin-top: 1.5em;
+      width: 100%;
+      padding: 0.8em;
+      background: #2a9d8f;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    button:hover {
+      background: #1f6f6a;
+    }
+    .status {
+      text-align: center;
+      margin-top: 1em;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Upload Jersey Product</h2>
+    <form id="uploadForm">
+      <label for="name">Jersey Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="price">Price (₦)</label>
+      <input type="number" id="price" name="price" required />
+
+      <label for="description">Description</label>
+      <textarea id="description" name="description" rows="4" required></textarea>
+
+      <label for="specs">Specs (optional)</label>
+      <textarea id="specs" name="specs" rows="2" placeholder='e.g., {"Size": "Large", "Team": "Real Madrid"}'></textarea>
+
+      <label for="image">Upload Image</label>
+      <input type="file" id="image" name="image" accept="image/*" required />
+
+      <button type="submit">Upload Jersey</button>
+      <div class="status" id="statusMsg"></div>
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById('uploadForm');
+    const statusMsg = document.getElementById('statusMsg');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      statusMsg.textContent = 'Uploading...';
+
+      const formData = new FormData(form);
+      const specsText = formData.get('specs');
+
+      if (specsText) {
+        try {
+          JSON.parse(specsText); // Validate JSON
+        } catch {
+          statusMsg.textContent = '❌ Specs must be valid JSON.';
+          return;
+        }
+      }
+
+      try {
+        const res = await fetch('http://localhost:5000/api/products', {
+          method: 'POST',
+          body: formData
+        });
+
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || 'Upload failed');
+
+        statusMsg.textContent = '✅ Jersey uploaded successfully!';
+        form.reset();
+      } catch (err) {
+        console.error(err);
+        statusMsg.textContent = '❌ Failed to upload jersey. Please try again.';
+      }
+    });
+  </script>
+</body>
+</html>

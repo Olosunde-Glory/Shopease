@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEase Orders & Deliveries</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f2f4f8;
+      color: #333;
+    }
+    header {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 1em;
+      text-align: center;
+    }
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: #ffffff;
+      padding: 1em;
+      margin: 1em;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .order-table {
+      margin: 1em;
+      background: white;
+      padding: 1em;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 0.8em;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+      vertical-align: top;
+    }
+    button {
+      padding: 0.4em 0.8em;
+      margin: 0.2em;
+      cursor: pointer;
+      border: none;
+      border-radius: 4px;
+      color: white;
+    }
+    .btn-deliver { 
+      background-color: #2a9d8f; 
+    }
+    .btn-cancel { 
+      background-color: #e76f51; 
+    }
+    .delivered-time { 
+      color: green; 
+      font-size: 0.8em; 
+    }
+    .status-delivered { 
+      font-weight: bold; 
+      color: green; 
+    }
+    .status-inprogress { 
+      font-weight: bold; 
+      color: orange; 
+    }
+    .status-cancelled { 
+      font-weight: bold; 
+      color: red; 
+    }
+    @media (max-width: 768px) {
+      .stats {
+        flex-direction: column;
+        gap: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ShopEase Orders & Deliveries</h1>
+    <p>Manage orders and deliveries efficiently</p>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div>Total Orders: <span id="totalOrders">0</span></div>
+      <div>In Progress: <span id="inProgressOrders">0</span></div>
+      <div>Delivered: <span id="deliveredOrders">0</span></div>
+    </section>
+
+    <section class="order-table">
+      <h2>All Orders</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Address</th>
+            <th>Location</th>
+            <th>Items</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="orderList"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    async function loadOrders() {
+      try {
+        const res = await fetch('http://localhost:5000/api/orders');
+        const orders = await res.json();
+
+        const tbody = document.getElementById('orderList');
+        tbody.innerHTML = '';
+
+        let total = 0, delivered = 0, inProgress = 0;
+
+        orders.forEach(order => {
+          total++;
+          if (order.status === 'Delivered') delivered++;
+          else inProgress++;
+
+          const row = document.createElement('tr');
+          row.innerHTML = `
+            <td>${order._id || order.id}</td>
+            <td>${order.name}<br><small>${order.email}<br>${order.phone}</small></td>
+            <td>${order.address}</td>
+            <td>${order.town}, ${order.lga}, ${order.state}</td>
+            <td>${order.items.map(item => `${item.name} x${item.quantity}`).join('<br>')}</td>
+            <td>₦${order.total.toLocaleString()}</td>
+            <td class="${getStatusClass(order.status)}">${order.status}</td>
+            <td>
+              ${order.status !== 'Delivered' ? `
+                <button class="btn-deliver" onclick="markDelivered('${order._id || order.id}')">Deliver</button>
+                <button class="btn-cancel" onclick="cancelOrder('${order._id || order.id}')">Cancel</button>
+              ` : `<span class="delivered-time">${formatDate(order.placedAt)}</span>`}
+            </td>
+          `;
+          tbody.appendChild(row);
+        });
+
+        document.getElementById('totalOrders').textContent = total;
+        document.getElementById('deliveredOrders').textContent = delivered;
+        document.getElementById('inProgressOrders').textContent = inProgress;
+      } catch (err) {
+        console.error('❌ Error loading orders:', err);
+        alert('Failed to load orders. Please check your connection or backend.');
+      }
+    }
+
+    function getStatusClass(status) {
+      if (status === 'Delivered') return 'status-delivered';
+      if (status === 'Cancelled') return 'status-cancelled';
+      return 'status-inprogress';
+    }
+
+    function formatDate(date) {
+      if (!date) return '';
+      return new Date(date).toLocaleString();
+    }
+
+    async function markDelivered(orderId) {
+      try {
+        await fetch(`http://localhost:5000/api/orders/${orderId}`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ status: 'Delivered', deliveredAt: new Date().toISOString() })
+        });
+        loadOrders();
+      } catch (err) {
+        console.error('❌ Failed to mark delivered:', err);
+        alert('Failed to update order status.');
+      }
+    }
+
+    async function cancelOrder(orderId) {
+      if (!confirm('Are you sure you want to cancel this order?')) return;
+      try {
+        await fetch(`http://localhost:5000/api/orders/${orderId}`, {
+          method: 'DELETE'
+        });
+        loadOrders();
+      } catch (err) {
+        console.error('❌ Failed to cancel order:', err);
+        alert('Could not cancel the order.');
+      }
+    }
+
+    // Initial load
+    loadOrders();
+  </script>
+</body>
+</html>

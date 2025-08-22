@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ - ShopEase</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f7f8fc;
+      color: #333;
+    }
+    header {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 1.5em 2em;
+      text-align: center;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    main {
+      max-width: 800px;
+      margin: 2em auto;
+      padding: 1em;
+    }
+    h1 {
+      color: #264653;
+      text-align: center;
+      margin-bottom: 1em;
+    }
+    .faq {
+      margin-bottom: 1.5em;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 1em;
+    }
+    .faq h3 {
+      color: #2a9d8f;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+    .faq h3:hover {
+      color: #e76f51;
+    }
+    .faq p {
+      margin-top: 0.5em;
+      display: none;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo" onclick="window.location.href='homepage.html'">ShopEase - FAQ</div>
+  </header>
+
+  <main>
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq">
+      <h3>How do I create an account?</h3>
+      <p>You can create an account by clicking the "Register" button on the homepage and filling out the required information.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Do I need an account to shop?</h3>
+      <p>Yes. For security and order tracking, you need to login or register before accessing the shop.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How do I reset my password?</h3>
+      <p>Click "Forgot Password" on the login page, enter your email, and you'll receive a reset link.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Can I track my order?</h3>
+      <p>Yes! Once logged in, go to your dashboard or order history to track your orders.</p>
+    </div>
+
+    <div class="faq">
+      <h3>What payment methods are accepted?</h3>
+      <p>We accept credit/debit cards, bank transfers, and other secure payment gateways.</p>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll('.faq h3').forEach(q => {
+      q.addEventListener('click', () => {
+        const answer = q.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>

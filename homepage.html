@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEase - Welcome</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { 
+      box-sizing: border-box; 
+      margin: 0; 
+      padding: 0; 
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fefefe;
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 1.5em 2em;
+      text-align: center;
+      animation: fadeInDown 1s ease-in-out;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      cursor: pointer;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #e9c46a;
+    }
+    .hero {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+    .hero video {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      filter: brightness(0.5);
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      animation: fadeInUp 1.5s ease;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      animation: fadeInUp 2s ease;
+    }
+    .cta-buttons a {
+      display: inline-block;
+      padding: 0.8em 2em;
+      margin: 1.5em 1em 0;
+      border-radius: 30px;
+      background-color: #e76f51;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s, transform 0.2s ease;
+      animation: fadeIn 2.5s ease;
+    }
+    .cta-buttons a:hover {
+      background-color: #c94f38;
+      transform: scale(1.05);
+    }
+    .counters, .testimonials {
+      padding: 4em 2em;
+      text-align: center;
+    }
+    .counters h2, .testimonials h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5em;
+      color: #264653;
+    }
+    .counter-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2em;
+    }
+    .counter {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #2a9d8f;
+    }
+    .testimonial-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2em;
+      justify-content: center;
+    }
+    .testimonial {
+      max-width: 300px;
+      background: #f1fdfc;
+      padding: 1.5em;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .testimonial:hover {
+      transform: translateY(-5px);
+    }
+    .footer {
+      background-color: #264653;
+      color: white;
+      text-align: center;
+      padding: 1.5em 1em;
+      font-size: 0.9rem;
+    }
+    @keyframes fadeInUp {
+      from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+      }
+      to { 
+        opacity: 1; 
+        transform: translateY(0); 
+      }
+    }
+    @keyframes fadeInDown {
+      from { 
+        opacity: 0; 
+        transform: translateY(-20px); 
+      }
+      to { 
+        opacity: 1; 
+        transform: translateY(0); 
+      }
+    }
+    @keyframes fadeIn {
+      from { 
+        opacity: 0; 
+      }
+      to { 
+        opacity: 1; 
+      }
+    }
+    @media (max-width: 768px) {
+      .hero h1 { 
+        font-size: 2rem; 
+      }
+      .counter { 
+        font-size: 1.5rem; 
+      }
+      .testimonial { 
+        max-width: 100%; 
+      }
+    }
+    .featured {
+      padding: 3em 2em;
+      background: #f9f9f9;
+    }
+    .featured-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2em;
+      justify-content: center;
+    }
+    .featured-item {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 1em;
+      max-width: 280px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .featured-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .featured-item h3 {
+      margin: 0.5em 0;
+      color: #264653;
+    }
+    .featured-item p {
+      color: #e76f51;
+      font-weight: bold;
+    }
+    .featured-item:hover {
+      transform: translateY(-5px);
+      cursor: pointer;
+    }
+    .site-review {
+      padding: 4em 2em;
+      background: #fefefe;
+      text-align: center;
+    }
+    #websiteReviewsDisplay p {
+      background: #f1fdfc;
+      padding: 1em;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+      margin-bottom: 1em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ShopEase</div>
+    <nav style="margin-top: 1em;">
+      <a href="#" onclick="goHome()" style="color: white; text-decoration: none; margin-right: 15px;">Home</a>
+      <a href="#" onclick="goShop()" style="color: white; text-decoration: none; margin-right: 15px;">Shop</a>
+      <a href="faq.html" style="color: white; text-decoration: none; margin-right: 15px;">FAQ</a>
+    </nav>  
+  </header>
+
+  <section class="hero">
+    <img src="images/ShopEase Jersey.jpg" alt="ShopEase Hero Image" style="width:80%; height:auto; max-height: 750px; object-fit: cover; border-radius: 10px;">
+    <h1>Shop Smart with ShopEase</h1>
+    <p>Your trusted store for gadgets, fashion, and everything in between.</p>
+    <div class="cta-buttons">
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="shop.html">Visit Shop</a>
+    </div>
+  </section>
+
+  <section class="featured">
+    <h2 style="text-align:center; color:#264653; margin-bottom:1em;">Featured Products</h2>
+    <div class="featured-grid">
+      <!-- Placeholder for products -->
+    </div>
+  </section>
+
+  <section class="counters">
+    <h2>Our Impact</h2>
+    <div class="counter-grid">
+      <div><div class="counter" data-count="5000">0</div><p>+ Happy Customers</p></div>
+      <div><div class="counter" data-count="250">0</div><p>+ Verified Vendors</p></div>
+      <div><div class="counter" data-count="1200">0</div><p>+ Daily Orders</p></div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Customers Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <p>"ShopEase has made online shopping so convenient. Fast delivery and great deals!"</p>
+        <strong>- Amaka, Lagos</strong>
+      </div>
+      <div class="testimonial">
+        <p>"I always find what I need at the best prices. Their support is top-notch!"</p>
+        <strong>- Tunde, Abuja</strong>
+      </div>
+      <div class="testimonial">
+        <p>"I love their user-friendly design and quick checkout. Highly recommended!"</p>
+        <strong>- Chika, Ibadan</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="site-review">
+    <h2 style="text-align:center; color:#264653; margin-bottom:1em;">Leave a Review About ShopEase</h2>
+    <form id="websiteReviewForm" style="max-width:500px;margin:auto;">
+      <input type="text" id="websiteReviewUser" placeholder="Your Name" required style="width:100%;padding:10px;margin-bottom:10px;border-radius:6px;border:1px solid #ccc;">
+      <textarea id="websiteReviewText" placeholder="Your thoughts about ShopEase..." required rows="4" style="width:100%;padding:10px;border-radius:6px;border:1px solid #ccc;margin-bottom:10px;"></textarea>
+      <button type="submit" style="background:#2a9d8f;color:#fff;padding:10px 20px;border:none;border-radius:30px;cursor:pointer;">Submit Review</button>
+    </form>
+
+    <div id="websiteReviewsDisplay" style="max-width:600px;margin:2rem auto;text-align:left;"></div>
+  </section>
+
+
+  <footer class="footer">
+    &copy; 2025 ShopEase. All rights reserved.
+  </footer>
+
+  <script>
+    const products = [
+    {
+      "id": "1",
+      "name": "Manchester United Home Jersey 2024-2025",
+      "price": 25000,
+      "image": "images/jerseys/Man U home 2024-2025.jpg",
+      "description": "Official Manchester United home jersey for the 2024 season. Made with breathable materials.",
+      "specs": {
+        "Team": "Manchester United",
+        "Season": "2024-2025",
+        "Type": "Home",
+        "Size": "M"
+      },
+      "reviews": [
+        {
+          "user": "JohnDoe",
+          "rating": 5,
+          "comment": "Great quality and fit! Love the design."
+        },
+        {
+          "user": "JaneSmith",
+          "rating": 4,
+          "comment": "Very comfortable, but the size runs a bit small."
+        },
+        {
+          "user": "FootballFan99",
+          "rating": 5,
+          "comment": "Best jersey I've ever owned! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Arsenal home Jersey 2024-2025",
+      "price": 24500,
+      "image": "images/jerseys/Arsenal home 2024-2025.webp",
+      "description": "Stylish Arsenal away kit featuring a modern gold trim for the 2024 campaign.",
+      "specs": {
+        "Team": "Arsenal",
+        "Season": "2024-2025",
+        "Type": "Home",
+        "Size": "M"
+      },
+      "reviews": [
+        {
+          "user": "JohnDoe",
+          "rating": 5,
+          "comment": "Great quality and fit! Love the design."
+        },
+        {
+          "user": "JaneSmith",
+          "rating": 4,
+          "comment": "Very comfortable, but the size runs a bit small."
+        },
+        {
+          "user": "FootballFan99",
+          "rating": 5,
+          "comment": "Best jersey I've ever owned! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Chelsea Home Jersey 2024-2025",
+      "price": 25000,
+      "image": "images/jerseys/Chelsea home 2024-2025.webp",
+      "description": "Official home kit of Chelsea FC, lightweight and sweat-wicking.",
+      "specs": {
+        "Team": "Chelsea",
+        "Season": "2024-2025",
+        "Type": "Home",
+        "Size": "L"
+      },
+      "reviews": [
+        {
+          "user": "JohnDoe",
+          "rating": 5,
+          "comment": "Great quality and fit! Love the design."
+        },
+        {
+          "user": "JaneSmith",
+          "rating": 4,
+          "comment": "Very comfortable, but the size runs a bit small."
+        },
+        {
+          "user": "FootballFan99",
+          "rating": 5,
+          "comment": "Best jersey I've ever owned! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Liverpool Home Jersey 2024-2025",
+      "price": 26000,
+      "image": "images/jerseys/Liverpool home 2024-2025.webp",
+      "description": "Liverpool's home kit with YNWA embroidery on the neck.",
+      "specs": {
+        "Team": "Liverpool",
+        "Season": "2024-2025",
+        "Type": "Home",
+        "Size": "M"
+      },
+      "reviews": [
+        {
+          "user": "JohnDoe",
+          "rating": 5,
+          "comment": "Great quality and fit! Love the design."
+        },
+        {
+          "user": "JaneSmith",
+          "rating": 4,
+          "comment": "Very comfortable, but the size runs a bit small."
+        },
+        {
+          "user": "FootballFan99",
+          "rating": 5,
+          "comment": "Best jersey I've ever owned! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Real Madrid Home Jersey 2024",
+      "price": 27000,
+      "image": "images/jerseys/Madrid home 2024-2025.jpg",
+      "description": "Elegant white kit with golden trims representing Real Madrid’s legacy.",
+      "specs": {
+        "Team": "Real Madrid",
+        "Season": "2024-2025",
+        "Type": "Home",
+        "Size": "L"
+      },
+      "reviews": [
+        {
+          "user": "JohnDoe",
+          "rating": 5,
+          "comment": "Great quality and fit! Love the design."
+        },
+        {
+          "user": "JaneSmith",
+          "rating": 4,
+          "comment": "Very comfortable, but the size runs a bit small."
+        },
+        {
+          "user": "FootballFan99",
+          "rating": 5,
+          "comment": "Best jersey I've ever owned! Highly recommend."
+        }
+      ]
+    }
+  ];
+
+  function goHome() {
+    const loggedIn = localStorage.getItem("isLoggedIn") === "true";
+    if (loggedIn) {
+      window.location.href = "index.html";
+    } else {
+      alert("🚫 You must be logged in to access the Home page.");
+    }
+  }
+
+  function goShop() {
+    const loggedIn = localStorage.getItem("isLoggedIn") === "true";
+    if (loggedIn) {
+      window.location.href = "shop.html";
+    } else {
+      alert("🚫 You must be logged in to access the Shop page.");
+    }
+  }
+
+  const grid = document.querySelector('.featured-grid');
+  products.forEach(product => {
+    const item = document.createElement('div');
+    item.className = 'featured-item';
+    item.innerHTML = `
+      <img src="${product.image}" alt="${product.name}" />
+      <h3>${product.name}</h3>
+      <p>₦${product.price.toLocaleString()}</p>
+    `;
+    item.onclick = () => {
+      alert('🚫 You need to login or register to access this product.');
+      window.location.href = 'login.html';
+    };
+    grid.appendChild(item);
+  });
+
+    // Animate counters
+    document.querySelectorAll('.counter').forEach(counter => {
+      const update = () => {
+        const target = +counter.getAttribute('data-count');
+        let current = +counter.innerText;
+        const increment = Math.ceil(target / 100);
+        if (current < target) {
+          counter.innerText = current + increment;
+          setTimeout(update, 20);
+        } else {
+          counter.innerText = target;
+        }
+      };
+      update();
+    });
+
+    // Restrict "Visit Shop" Button
+    document.querySelector('.cta-buttons a[href="shop.html"]').addEventListener('click', function(e) {
+      if (!localStorage.getItem("isLoggedIn")) {
+        e.preventDefault();
+        alert("🚫 You need to login or register to access the shop.");
+        window.location.href = "login.html";
+      }
+    });
+
+    // Website Review Logic
+    const websiteReviewsDisplay = document.getElementById("websiteReviewsDisplay");
+    const websiteReviewForm = document.getElementById("websiteReviewForm");
+
+    function displayWebsiteReviews() {
+      const reviews = JSON.parse(localStorage.getItem("websiteReviews") || "[]");
+      websiteReviewsDisplay.innerHTML = reviews.length
+        ? reviews.map(r => `<p><strong>${r.user}</strong>: ${r.text}</p>`).join("")
+        : "<p>No reviews yet.</p>";
+    }
+
+    websiteReviewForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      const user = document.getElementById("websiteReviewUser").value.trim();
+      const text = document.getElementById("websiteReviewText").value.trim();
+      if (!user || !text) return alert("Please fill in all fields.");
+
+      const newReview = { user, text };
+      const allReviews = JSON.parse(localStorage.getItem("websiteReviews") || "[]");
+      allReviews.push(newReview);
+      localStorage.setItem("websiteReviews", JSON.stringify(allReviews));
+
+      e.target.reset();
+      displayWebsiteReviews();
+      alert("✅ Thank you for your review!");
+    });
+
+    displayWebsiteReviews();
+  </script>
+</body>
+</html>

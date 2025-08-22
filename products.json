@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "1",
+    "name": "Manchester United Home Jersey 2024-2025",
+    "price": 25000,
+    "image": "images/jerseys/Man U home 2024-2025.jpg",
+    "description": "Official Manchester United home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Manchester United",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Arsenal home Jersey 2024-2025",
+    "price": 24500,
+    "image": "images/jerseys/Arsenal home 2024-2025.webp",
+    "description": "Stylish Arsenal away kit featuring a modern gold trim for the 2024 campaign.",
+    "specs": {
+      "Team": "Arsenal",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Chelsea Home Jersey 2024-2025",
+    "price": 25000,
+    "image": "images/jerseys/Chelsea home 2024-2025.webp",
+    "description": "Official home kit of Chelsea FC, lightweight and sweat-wicking.",
+    "specs": {
+      "Team": "Chelsea",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Liverpool Home Jersey 2024-2025",
+    "price": 26000,
+    "image": "images/jerseys/Liverpool home 2024-2025.webp",
+    "description": "Liverpool's home kit with YNWA embroidery on the neck.",
+    "specs": {
+      "Team": "Liverpool",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Real Madrid Home Jersey 2024",
+    "price": 27000,
+    "image": "images/jerseys/Madrid home 2024-2025.jpg",
+    "description": "Elegant white kit with golden trims representing Real Madrid’s legacy.",
+    "specs": {
+      "Team": "Real Madrid",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Barcelona Away Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Barcelona away 2024-2025.jpg",
+    "description": "Official Barcelona away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Barcelona",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Manchester City Home Jersey 2024",
+    "price": 25500,
+    "image": "images/jerseys/Man City home 2024-2025.jpg",
+    "description": "Official Manchester City home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Manchester City",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "XL"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Juventus Home Jersey 2024",
+    "price": 24000,
+    "image": "images/jerseys/Juventus home 2024-2025.avif",
+    "description": "Official Juventus home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Juventus",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "AC Milan Away Jersey 2024",
+    "price": 25000,
+    "image": "images/jerseys/AC Milan away 2024-2025.avif",
+    "description": "Official AC Milan away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "AC Milan",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Paris Saint-Germain Home Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/PSG home 2024-2025.webp",
+    "description": "Official PSG home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "PSG",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "S"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Real Madrid Away Jersey 2024",
+    "price": 27000,
+    "image": "images/jerseys/Madrid away 2024-2025.avif",
+    "description": "Official Real Madrid away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Real Madrid",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Real Madrid Third Jersey 2024",
+    "price": 27000,
+    "image": "images/jerseys/Madrid third 2024-2025.jpg",
+    "description": "Official Real Madrid third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Real Madrid",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Manchester United Away Jersey 2024-2025",
+    "price": 25000,
+    "image": "images/jerseys/Man U away 2024-2025.jpg",
+    "description": "Official Manchester United away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Manchester United",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Manchester United Third Jersey 2024-2025",
+    "price": 25000,
+    "image": "images/jerseys/Man U third 2024-2025.webp",
+    "description": "Official Manchester United third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Manchester United",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Arsenal away Jersey 2024-2025",
+    "price": 24500,
+    "image": "images/jerseys/Arsenal away 2024-2025.jpg",
+    "description": "Stylish Arsenal away kit featuring a modern gold trim for the 2024 campaign.",
+    "specs": {
+      "Team": "Arsenal",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Arsenal third Jersey 2024-2025",
+    "price": 24500,
+    "image": "images/jerseys/Arsenal-Third-jersey-20242025.jpg",
+    "description": "Stylish Arsenal third kit featuring a modern gold trim for the 2024 campaign.",
+    "specs": {
+      "Team": "Arsenal",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Paris Saint-Germain Away Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/PSG away 2024-2025.jpg",
+    "description": "Official PSG away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "PSG",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "S"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Paris Saint-Germain Third Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/PSG third 2024-2025.avif",
+    "description": "Official PSG third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "PSG",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "S"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "AC Milan Home Jersey 2024",
+    "price": 25000,
+    "image": "images/jerseys/AC Milan home 2024-2025.jpg",
+    "description": "Official AC Milan home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "AC Milan",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "AC Milan Third Jersey 2024",
+    "price": 25000,
+    "image": "images/jerseys/AC Milan Third 2024-2025.jpg",
+    "description": "Official AC Milan third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "AC Milan",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Inter Milan Third Jersey 2024",
+    "price": 25000,
+    "image": "images/jerseys/Inter Milan third 2024-2025.jpg",
+    "description": "Official Inter Milan third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Inter Milan",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Inter Milan Home Jersey 2024",
+    "price": 25000,
+    "image": "images/jerseys/Inter Milan home 2024-2025.jpg",
+    "description": "Official Inter Milan home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Inter Milan",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Inter Milan Away Jersey 2024",
+    "price": 25000,
+    "image": "images/jerseys/Inter Milan away 2024-2025.jpg",
+    "description": "Official Inter Milan away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Inter Milan",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Manchester City Away Jersey 2024",
+    "price": 25500,
+    "image": "images/jerseys/Man City away 2024-2025.webp",
+    "description": "Official Manchester City away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Manchester City",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "XL"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Manchester City Third Jersey 2024",
+    "price": 25500,
+    "image": "images/jerseys/Man City third 2024-2025.webp",
+    "description": "Official Manchester City third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Manchester City",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "XL"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Manchester City fourth Jersey 2024",
+    "price": 25500,
+    "image": "images/jerseys/Man City fourth 2024-2025.webp",
+    "description": "Official Manchester City fourth jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Manchester City",
+      "Season": "2024-2025",
+      "Type": "Fourth",
+      "Size": "XL"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Juventus Away Jersey 2024",
+    "price": 24000,
+    "image": "images/jerseys/Juventus away 2024-2025.jpg",
+    "description": "Official Juventus away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Juventus",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Juventus Third Jersey 2024",
+    "price": 24000,
+    "image": "images/jerseys/Juventus third 2024-2025.jpg",
+    "description": "Official Juventus third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Juventus",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "L"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Chelsea Third Jersey 2024-2025",
+    "price": 23000,
+    "image": "images/jerseys/Chelsea third 2024-2025.webp",
+    "description": "Official third kit of Chelsea FC, lightweight and sweat-wicking.",
+    "specs": {
+      "Team": "Chelsea",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "XL"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Chelsea Away Jersey 2024-2025",
+    "price": 23000,
+    "image": "images/jerseys/Chelsea away 2024-2025.webp",
+    "description": "Official away kit of Chelsea FC, lightweight and sweat-wicking.",
+    "specs": {
+      "Team": "Chelsea",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "XL"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Liverpool Away Jersey 2024-2025",
+    "price": 26000,
+    "image": "images/jerseys/Liverpool away 2024-2025.jpg",
+    "description": "Liverpool's away kit with YNWA embroidery on the neck.",
+    "specs": {
+      "Team": "Liverpool",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Liverpool Third Jersey 2024-2025",
+    "price": 26000,
+    "image": "images/jerseys/Liverpool third 2024-2025.webp",
+    "description": "Liverpool's third kit with YNWA embroidery on the neck.",
+    "specs": {
+      "Team": "Liverpool",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Barcelona Home Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Barcelona-Mens-Home-jersey-20242025.jpg",
+    "description": "Official Barcelona home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Barcelona",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Barcelona Third Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Barcelona third 2024-2025.webp",
+    "description": "Official Barcelona third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Barcelona",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Al Nassr Home Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Al Nassr home 2024-2025.avif",
+    "description": "Official Al Nassr home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Al Nassr",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Al Nassr Away Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Al-Nassr away 2024-2025.png",
+    "description": "Official Al Nassr away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Al Nassr",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Inter Miami Third Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Inter Miami third 2024-2025.webp",
+    "description": "Official Inter Miami third jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Inter Miami",
+      "Season": "2024-2025",
+      "Type": "Third",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Inter Miami Away Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Inter Miami away 2024-2025.jpg",
+    "description": "Official Inter Miami away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Inter Miami",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Inter Miami Home Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Inter Miami home 2024-2025.avif",
+    "description": "Official Inter Miami home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Inter Miami",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Portugal Home Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Portugal-Home-jersey-20242025.jpg",
+    "description": "Official Portugal home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Portugal",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Portugal Away Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Portugal-Away-jersey-20242025.jpg",
+    "description": "Official Portugal away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Portugal",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Argentina Home Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/Argentine-home-2024-2025.jpg",
+    "description": "Official Argentina home jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Argentina",
+      "Season": "2024-2025",
+      "Type": "Home",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Argentina Away Jersey 2024",
+    "price": 26500,
+    "image": "images/jerseys/ARGENTINE-Away-2024-2025.jpg",
+    "description": "Official Argentina away jersey for the 2024 season. Made with breathable materials.",
+    "specs": {
+      "Team": "Argentina",
+      "Season": "2024-2025",
+      "Type": "Away",
+      "Size": "M"
+    },
+    "reviews": [
+      {
+        "user": "JohnDoe",
+        "rating": 5,
+        "comment": "Great quality and fit! Love the design."
+      },
+      {
+        "user": "JaneSmith",
+        "rating": 4,
+        "comment": "Very comfortable, but the size runs a bit small."
+      },
+      {
+        "user": "FootballFan99",
+        "rating": 5,
+        "comment": "Best jersey I've ever owned! Highly recommend."
+      }
+    ]
+  }
+]
